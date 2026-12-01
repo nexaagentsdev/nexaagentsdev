@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://nexaagents.dev"><b>nexaagents.dev</b></a>
   &nbsp;·&nbsp;
-  <a href="https://nexaagentsdev.github.io/nexa-agents/"><b>▶ Watch the tutorial</b></a>
+  <a href="https://nexaagentsdev.github.io/nexa-agents/"><b>Watch the tutorial</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/nexaagentsdev/nexa-agents"><b>Explore the code</b></a>
   &nbsp;·&nbsp;
@@ -24,6 +24,6 @@
 
 | | |
 | --- | --- |
-| 🔎 **Scout** · research with real sources | ✍️ **Quill** · writing that sounds human |
-| 🧭 **Atlas** · plans you actually follow | 📊 **Sage** · numbers, calculated exactly |
-| 💬 **Echo** · support replies that calm people down | 🎨 **Nova** · ideas, names and images |
+| **Scout** · research with real sources | **Quill** · writing that sounds human |
+| **Atlas** · plans you actually follow | **Sage** · numbers, calculated exactly |
+| **Echo** · support replies that calm people down | **Nova** · ideas, names and images |
