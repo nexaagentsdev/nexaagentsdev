@@ -18,6 +18,17 @@
   <a href="https://x.com/nexaagentsdev"><b>@nexaagentsdev</b></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>$NEXA is live on Elysium</b><br>
+      <sub>Official contract address</sub><br>
+      <code>removed</code><br>
+      <sub>Also at the top of <a href="https://nexaagents.dev">nexaagents.dev</a> and in the <a href="https://github.com/nexaagentsdev/nexa-agents">nexa-agents</a> repository.</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://nexaagentsdev.github.io/nexa-agents/"><img src="cover.png" alt="Watch the Nexa tutorial" width="80%"></a>
 </p>
